@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Code Compiler</title>
+    <link rel="stylesheet" href="comp.css">
+</head>
+<body>
+    <script src="comp.js"></script>
+  <div class="container">
+    <div class="row">
+      <select id="langSelect">
+        <option value="0">Python</option>
+        <option value="4">JavaScript</option>
+        <option value="7">C</option>
+        <option value="77">C++</option>
+        <option value="8">Java</option>
+      </select>
+      <button id="compileBtn">Compile</button>
+    </div>
+    <textarea id="codeEditor" placeholder="Write your code here..."></textarea>
+    <div class="output-label">Output Console</div>
+    <div class="output-console" id="outputConsole"></div>
+    <div class="error" id="errorMsg"></div>
+  </div>
+</body>
+</html>
